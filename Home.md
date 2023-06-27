@@ -10,10 +10,10 @@ Le but de cette page est purement personnel mais peut servir de ressource pour l
 
 # Installation du projet 
 La stack :  
-PHP 8.2.7
-mysql  Ver 15.1 Distrib 10.6.12-MariaDB
+PHP 8.2.7  
+mysql  Ver 15.1 Distrib 10.6.12-MariaDB  
 Apache 2.4.52   
-Tailwinds 3.3.2
+Tailwinds 3.3.2  
 
 Pour exécuter ce code il faudra dans l'ordre.  
 cloner le folder dans votre WWW, faire un SYMLINK ou alors avec un VHOST (configuration APACHE).      
